@@ -1,0 +1,17 @@
+[
+  {
+    "method": "PUT",
+    "url": "http://localhost:3000/api/station",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "id": "STATION_123",
+      "gridCapacity": 12345,
+      "chargers": [
+        { "id": "charger_1", "maxPower": 123, "numConnectors": 2 },
+        { "id": "charger_2", "maxPower": 321, "numConnectors": 2 }
+      ]
+    }
+  }
+]

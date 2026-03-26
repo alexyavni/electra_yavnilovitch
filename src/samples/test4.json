@@ -1,0 +1,30 @@
+[
+  {
+    "method": "PUT",
+    "url": "http://localhost:3000/api/station",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "id": "station1",
+      "gridCapacity": 500,
+      "chargers": [
+        { "id": "charger_1", "maxPower": 600, "numConnectors": 2 },
+        { "id": "charger_2", "maxPower": 400, "numConnectors": 2 }
+      ]
+    }
+  },
+  {
+    "method": "POST",
+    "url": "http://localhost:3000/api/sessions",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "id": "s1",
+      "chargerId": "charger_2",
+      "connectorId": "1",
+      "vehicleMaxPower": 400
+    }
+  }
+]

@@ -1,0 +1,1 @@
+ALTER TABLE "chargers" ALTER COLUMN "numConnectors" SET DATA TYPE integer;

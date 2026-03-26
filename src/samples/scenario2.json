@@ -1,0 +1,76 @@
+[
+  {
+    "method": "PUT",
+    "url": "http://localhost:3000/api/station",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "id": "station1",
+      "gridCapacity": 400,
+      "chargers": [
+        { "id": "CP001", "maxPower": 300, "numConnectors": 2 },
+        { "id": "CP002", "maxPower": 300, "numConnectors": 2 }
+      ]
+    }
+  },
+  {
+    "method": "POST",
+    "url": "http://localhost:3000/api/sessions",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "id": "s1",
+      "chargerId": "CP001",
+      "connectorId": "1",
+      "vehicleMaxPower": 150
+    }
+  },
+  {
+    "method": "POST",
+    "url": "http://localhost:3000/api/sessions",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "id": "s2",
+      "chargerId": "CP002",
+      "connectorId": "1",
+      "vehicleMaxPower": 150
+    }
+  },
+  {
+    "method": "POST",
+    "url": "http://localhost:3000/api/sessions",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "id": "s3",
+      "chargerId": "CP001",
+      "connectorId": "2",
+      "vehicleMaxPower": 150
+    }
+  },
+  {
+    "method": "POST",
+    "url": "http://localhost:3000/api/sessions",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "id": "s4",
+      "chargerId": "CP002",
+      "connectorId": "2",
+      "vehicleMaxPower": 150
+    }
+  },
+  {
+    "method": "DELETE",
+    "url": "http://localhost:3000/api/session/s1",
+    "headers": {
+      "Content-Type": "application/json"
+    }
+  }
+]

@@ -1,0 +1,1 @@
+ALTER TABLE "chargers" ADD COLUMN "multiplier" double precision NOT NULL;
